@@ -9,8 +9,7 @@ A simple and responsive **React News Application** that fetches and displays the
 - 🧭 Navbar for easy navigation  
 - 🗞️ Shows latest news articles  
 - ⏳ Loading spinner while fetching data  
-- 🧩 Reusable React components  
-- 📱 Responsive design  
+- 🧩 Reusable React components    
 - ⚛️ Built with Create React App  
 
 ---
